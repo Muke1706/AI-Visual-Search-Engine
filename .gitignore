@@ -1,0 +1,30 @@
+# Image datasets
+data/
+
+
+# Node.js dependencies
+node_modules/
+
+# Python cache and virtual environment
+__pycache__/
+*.pyc
+visual_search/
+
+# Temporary upload folder
+uploads/
+
+# Vector database files (optional, but good practice for large files)
+# If your .pkl files are very large, you can ignore them.
+# If they are small enough for GitHub (under 100MB), you can comment these out.
+*.pkl
+
+# Next.js build and cache folders (inside the frontend directory)
+frontend/.next/
+frontend/out/
+
+# Log files
+*.log
+
+# Environment variables (very important for security)
+.env
+.env*.local
