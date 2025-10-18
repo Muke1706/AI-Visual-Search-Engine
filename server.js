@@ -34,7 +34,7 @@ app.post('/api/search', upload.single('image'), (req, res) => {
   console.log(`Image uploaded to: ${imagePath}`);
 
   // Spawn a new Python process to run our search script
-  const pythonProcess = spawn('python', ['search.py', imagePath]);
+  const pythonProcess = spawn('C:\\Users\\konda\\anaconda3\\envs\\visual_search\\python.exe', ['search.py', imagePath]);
 
   let results = '';
   // Listen for data (the results) from the Python script's output
