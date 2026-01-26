@@ -2,10 +2,6 @@
 
 A full-stack web application that allows users to upload an image of a fashion product and receive visually similar items from a product catalog, using a content-based image retrieval (CBIR) system.
 
-![Visual Search Engine in Action](link-to-your-screenshot-or-gif.gif) ## Live Demo
-
-[Link to your deployed application]
-
 ## Key Features
 
 -   **Semantic Visual Search**: Finds products based on visual content and meaning, not just tags.
@@ -34,7 +30,7 @@ To run this project locally, follow these steps:
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/ai-visual-search-engine.git](https://github.com/your-username/ai-visual-search-engine.git)
+    git clone [https://github.com/Muke1706/ai-visual-search-engine.git](https://github.com/Muke1706/ai-visual-search-engine.git)
     cd ai-visual-search-engine
     ```
 
